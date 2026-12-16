@@ -1,0 +1,36 @@
+name: flat-hunter
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"  # каждые 15 мин; GitHub может задерживать запуск на 5–15 мин
+  workflow_dispatch:       # кнопка «Run workflow» для ручного запуска
+
+concurrency:
+  group: flat-hunter
+  cancel-in-progress: false
+
+permissions:
+  contents: write          # чтобы сохранять state.json обратно в репозиторий
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 14
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Поиск и публикация
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python bot.py
+      - name: Сохранить состояние
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          [ -f state.json ] || exit 0
+          git add state.json
+          git diff --cached --quiet || (git commit -m "state $(date -u +%FT%H:%MZ)" -q && git push -q)
