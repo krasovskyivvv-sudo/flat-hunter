@@ -2,7 +2,10 @@ name: flat-hunter
 
 on:
   schedule:
-    - cron: "*/15 * * * *"  # каждые 15 мин; GitHub может задерживать запуск на 5–15 мин
+    # раз в час с 9:00 до 23:00 по Варшаве. Cron в GitHub идёт по UTC, поэтому
+    # берём 7–22 UTC (покрывает и зимнее, и летнее время), а лишние часы
+    # отсекает шаг «Проверка времени» ниже. GitHub может задержать запуск на 5–15 мин.
+    - cron: "5 7-22 * * *"
   workflow_dispatch:       # кнопка «Run workflow» для ручного запуска
 
 concurrency:
@@ -15,19 +18,32 @@ permissions:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 14
+    timeout-minutes: 20
     steps:
+      - name: Проверка времени
+        id: window
+        run: |
+          h=$(TZ=Europe/Warsaw date +%-H)
+          echo "Варшава: $(TZ=Europe/Warsaw date '+%F %H:%M')"
+          if [ "${{ github.event_name }}" != "schedule" ] || { [ "$h" -ge 9 ] && [ "$h" -le 23 ]; }; then
+            echo "go=1" >> "$GITHUB_OUTPUT"
+          else
+            echo "Вне окна 9:00–23:00, пропускаю"
+          fi
       - uses: actions/checkout@v4
+        if: steps.window.outputs.go == '1'
       - uses: actions/setup-python@v5
+        if: steps.window.outputs.go == '1'
         with:
           python-version: "3.12"
       - name: Поиск и публикация
+        if: steps.window.outputs.go == '1'
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: python bot.py
       - name: Сохранить состояние
-        if: always()
+        if: always() && steps.window.outputs.go == '1'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
