@@ -452,7 +452,7 @@
   }
  },
  "last_full": "2026-12-16T15:34:44.300184+01:00",
- "last_run": "2026-12-16T15:34:44.300184+01:00",
+ "last_run": "2026-12-16T15:57:07.271361+01:00",
  "market": {
   "Bemowo": 89.7,
   "Białołęka": 81.2,
@@ -3661,6 +3661,123 @@
    "subdistrict": "Jelonki Południowe",
    "title": "Dwupokojowe mieszkanie z miejscem parkingowym - Dźwigowa",
    "url": "https://www.otodom.pl/pl/oferta/dwupokojowe-mieszkanie-z-miejscem-parkingowym-dzwigowa-ID4Er0Z"
+  },
+  "68742354": {
+   "aircon": true,
+   "area": 48,
+   "balcony": true,
+   "build_year": 2015,
+   "condition": "Высокий стандарт",
+   "costs": {
+    "commission": "yes"
+   },
+   "created": "2026-12-16T14:36:34+00:00",
+   "czynsz": 910,
+   "deposit": 3500,
+   "district": "Bemowo",
+   "floor": "3/5",
+   "free_from": "2026-12-16",
+   "furnished": "yes",
+   "id": "68742354",
+   "images": [
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImFyazRoZDk3bGxzNDMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.gNWMrw5EfqftfBMleKVvkq7Vtf7VppHIpY1MCKSSjXI/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Inl0bW4xM3FlZzN2aDMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.xyS045Ypk3gz5WDFBEh0f8gU2rbu7BIke3DtzaJYEGk/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjR1bWIxcWR2ZGlpNTItRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.n5iEh_ZZY8NVcgfZQaHQhOxqyWU6xGzjmMKp2RKUyg8/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjgxMHBhem91dGc0OS1FQ09TWVNURU0iLCJ3IjpbeyJmbiI6ImVudmZxcWUxYXk0azEtQVBMIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.dmxamqMFcXGVHSEzM3RshkaPUPYz2DuUC63FBffBeq0/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Im1uOTRlaTY0Z3B2eTEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.VLnDR8Cx7EPn3XAjge9O6o86FVJ5dkhnRKLQaT1OS1k/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InFoMDk0eXIyMm9uay1FQ09TWVNURU0iLCJ3IjpbeyJmbiI6ImVudmZxcWUxYXk0azEtQVBMIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.9RkUNTqkEutq5pxsTBq9gDrQkICO57r3dr7M9d_Dt-s/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Imc5Ymc3bmFtd2E2czItRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.Sy3qA0hwc_6WUvGve9Ziw9z-pusEa7869bdRcdcM25M/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImUwb3Y5cWFxM2czai1FQ09TWVNURU0iLCJ3IjpbeyJmbiI6ImVudmZxcWUxYXk0azEtQVBMIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.EG7NZvs12nWzhpm2799ql9ALhZ7OXeAQWqi9sSWhpV8/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InF5MWdzMDdyd2dkNC1FQ09TWVNURU0iLCJ3IjpbeyJmbiI6ImVudmZxcWUxYXk0azEtQVBMIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.D15ph_FiooUe_Kh5_TqEoUmzpZGHf8VZh5P0owcmEpw/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImljNXZoNTFicGJ1bjItRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.Cc_6GUZorhTMj849mSfs0DgKTXyUgArS_g82Mz_BTZo/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImRiaDZjN2l4Y3ExajEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.yipOCUo9nZFl6QrzenKbQ9FS5NQP2kFaaFvJhz18fGU/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Im9yeW54OWIwMG9xZzEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.uTHMpdhlftYku0_zFkQH1tg13smgi6tNWaoj-LV_J2U/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InZidjhqODA3ankxMzMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.hkVGTR94A7jzjREYw8FXrZ6yYTgXwzWfUE7WqS3Ztio/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjhicWN3NDhzNmlxMy1FQ09TWVNURU0iLCJ3IjpbeyJmbiI6ImVudmZxcWUxYXk0azEtQVBMIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.g5G6SZH7iHAxkd9pjvB9znXFyc5yS0iSxbctZzQ7cjg/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjlwamJtcXEwbHRzZzMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.PZKLVQDti0EhDx5TWIln2KHewsQ_ThPt1UurH24jB78/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjJwMjgyaTlucGljbDEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.Bt7WWRNWztmJ6AgB7pTH3TMtLAaKtlOZ2ZVnYEqEjRA/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjJxNjdldGZnOWdhdTItRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.dsFeCYm2PdX6wRVhAEmRDImC3XrLkBQn9QqSKpMS3SM/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InlsdzBpenJ1dGtiNzMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.LLLC0WvmChBTEO9zsQpfXC_dZNBEEjNA-yHWbanJ_lY/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InoyZTZqZm5taHc0NjItRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.ka-CP0CnY8hhxp6_uKl3d34ZXZ5c4Anl3Z4Cjnq_nXY/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InJybDYxemFycTRoejItRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.mkYGpH_RmoxRq0j0Xg7Anxrqj4-pW845LC9mxUTItGQ/image"
+   ],
+   "lift": true,
+   "metro": true,
+   "pets": "unknown",
+   "price": 3500,
+   "private": false,
+   "promoted": false,
+   "queued_at": "2026-12-16T15:57:07.271361+01:00",
+   "rooms": 2,
+   "slug": "2-pokoje-bemowo-balkon-metro-ID4Er1E",
+   "status": "active",
+   "street": "ul. Batalionów Chłopskich",
+   "subdistrict": "Chrzanów",
+   "title": "2 Pokoje | Bemowo | Balkon | Metro",
+   "url": "https://www.otodom.pl/pl/oferta/2-pokoje-bemowo-balkon-metro-ID4Er1E"
+  },
+  "68742374": {
+   "aircon": false,
+   "area": 46,
+   "balcony": true,
+   "build_year": 2026,
+   "condition": null,
+   "costs": {
+    "deposit": 3712,
+    "metered": [
+     "свет",
+     "вода",
+     "отопление"
+    ]
+   },
+   "created": "2026-12-16T14:41:23+00:00",
+   "czynsz": 395,
+   "deposit": 3712,
+   "district": "Ursynów",
+   "floor": "1/7",
+   "free_from": "2026-12-16",
+   "furnished": "yes",
+   "id": "68742374",
+   "images": [
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Inlrb3Z4NmRodzc2YzMtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.0WJwA3GDBs-x8arqbHXkS3jy6Mtf0yAkSLAXB8Me5fA/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImNhZ2k1cjdidTR4NDMtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.NqKp43oVCqvzj8AUyRAPYSzG_5wp55ZMBwy4oZAKLsY/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImxmNnFtMHFuaGw5Ni1BUEwiLCJ3IjpbeyJmbiI6ImVudmZxcWUxYXk0azEtQVBMIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.wwG12FhRCJOmJ7AbYlkRhJGAkzbuSg_Om7c1m3A9cKc/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImF2dWZsY3J3OGtraTItQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.pcEDj7tmLeE_0uz9dgXFtUYR_v9p5CstCl4FeE_zCnI/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImNxcTN3bmZhbzIxMi1BUEwiLCJ3IjpbeyJmbiI6ImVudmZxcWUxYXk0azEtQVBMIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.t9HmLCeEHj25INJ8W1L2BqvAUjJ4iWKbX3KkPNH2rTE/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImV1MWdua3A1NDd3azItQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.ytj8pSe5TNE2NmGMz7l7Rrs0otC9kvVFXj8o_JI-PMI/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IndsNWlxYXVtMG1uYzMtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.c4Vwu9FOhBrrWT7Fd_Y7DGpod-SsiATeHKE1g2Ljk80/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjZwaWd6Y2pzOW1rci1BUEwiLCJ3IjpbeyJmbiI6ImVudmZxcWUxYXk0azEtQVBMIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.XjX_NPNia5oDx-TWeZFMEKUkPNXXui6K7X-OiSgPPec/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InZ3a2gwdG9teWZ2ZDMtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.Stz9HLGDq7A7Xip_-pK7LXUNKlSVsY4SBNfRYDzaQlk/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjN6NndzZzZlcXc5Ni1BUEwiLCJ3IjpbeyJmbiI6ImVudmZxcWUxYXk0azEtQVBMIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.Hpyl8maW53N7ie7BmNly3IV2fUYqvu5xAF2yvDUiBtw/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InBzZzRzMGdueTJ4MDMtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.16AmC8GWLRc4afqpacFlHYS1MtMMCfPIUTUiHn3m03M/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InV1ZGN1bzZrN3U3ei1BUEwiLCJ3IjpbeyJmbiI6ImVudmZxcWUxYXk0azEtQVBMIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.xhE4ksTZSCO2C9Plos1rDuxb88SmehsSJHQLUZeeZkM/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InN1Zmc0djFwZzBwdDMtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.kv9I0EjgZfyOSzPC5UR8dOZznipNUls1CgMTAjYDUpo/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Inl5N2RqZXptd25jNzItQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.94IRNCElFdAWb2O0r1p8YKArzMriFKFcG2WH6sJZo_8/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Im0xNXEyZXNrNjRtaDItQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.-pk3oDoe67qEoXMbWZPAIL4rkBOOhPLZtrMhqJJ8A7Q/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImNwOHFpNDhhcW5pcDEtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.tZ3Wh86V8rMgTUMseRAGgcPTvWkc_TZVL4GeDV7okfQ/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImdnMTE3ZXZmdnpnZjMtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.VTHAwuAPQMZcjGYHBbe6lRGz5bz8124vxBCAwAkknoc/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InJ3b2Y2NjlmcXpuODEtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.JHERma0oml7pl1xZhrADGy1DnSK30-4EdjQTllWeMs4/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjJ1OGt5NjAyb2IwZTEtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.aON5Q8pLqZDCi2GdTVX7rynb6ct3JcRZ-xjzdLlVMcs/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Ims4aXliaWhkbTc2by1BUEwiLCJ3IjpbeyJmbiI6ImVudmZxcWUxYXk0azEtQVBMIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.DrRCR2KssypbnlOohJiENcvCDerC8uhN2dD5SSuRXeU/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InY2NTNnanptMmVnNS1BUEwiLCJ3IjpbeyJmbiI6ImVudmZxcWUxYXk0azEtQVBMIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.KZKQ7IgbVP0s_nnR7b69yegtJi8lhh3XPuNJ2UoIktA/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImIxZGpzemN3NDV5czItQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.sM86GWMl6XHRGgI9Qi2Qqd6t2b6ulxqujvfweEsx53Y/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Im03dnk5d2QyamVwMzMtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.Wyns4rn2RDqLQrpB2HbNMQ4DvXStjYfb8vRgMqDZJts/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImtqOTAzbXFhcDY5YS1BUEwiLCJ3IjpbeyJmbiI6ImVudmZxcWUxYXk0azEtQVBMIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.lu4WBKLSkneEAp_PeyxtQzai4r1kg3v7WZ5o6P7VkQ0/image"
+   ],
+   "lift": true,
+   "metro": false,
+   "pets": "yes",
+   "price": 2970,
+   "private": false,
+   "promoted": false,
+   "queued_at": "2026-12-16T15:57:07.271361+01:00",
+   "rooms": 2,
+   "slug": "nowe-i-wyposazone-przy-pkp-jeziorki-bez-prowizji-ID4Er1Y",
+   "status": "active",
+   "street": "ul. Karczunkowska",
+   "subdistrict": "Jeziorki Południowe",
+   "title": "Nowe i wyposażone | Przy PKP Jeziorki | Bez prowizji",
+   "url": "https://www.otodom.pl/pl/oferta/nowe-i-wyposazone-przy-pkp-jeziorki-bez-prowizji-ID4Er1Y"
   }
  },
  "rejected": {
@@ -3735,6 +3852,14 @@
   "68742243": [
    "budget",
    "2026-12-16T15:34:44.300184+01:00"
+  ],
+  "68742378": [
+   "budget",
+   "2026-12-16T15:57:07.271361+01:00"
+  ],
+  "68742410": [
+   "pets",
+   "2026-12-16T15:57:07.271361+01:00"
   ],
   "9000062410": [
    "duplicate",
