@@ -16,6 +16,10 @@ pets = "allowed_or_unknown"
 max_move_in_months_ahead = 1
 require_czynsz_known = false   # true = пропускать объявления, где czynsz не указан
 private_only = false           # true = только собственники, без агентств
+# Дом и стандарт: дом не старше этого года (0 = без ограничения). «Требует ремонта» отсеивается всегда.
+min_build_year = 2010
+# Если год постройки не указан: true = брать, только если в тексте «новостройка» или «высокий стандарт»
+require_good_standard = true
 
 [run]
 initial_days = 1               # при первом запуске взять объявления за последние N дней

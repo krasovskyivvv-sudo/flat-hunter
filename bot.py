@@ -427,9 +427,12 @@ def fetch_detail(ad: dict, today: date) -> dict | None:
     }
 
 
-def dedup_key(ad: dict) -> str:
+def dedup_keys(ad: dict) -> set[str]:
+    """Одна и та же квартира, перевыложенная под новым id или другим агентством:
+    совпадает название, либо район + комнаты + площадь + цена."""
     title = re.sub(r"\W+", "", norm(ad.get("title") or ""))[:40]
-    return f"{ad.get('district')}|{ad.get('area')}|{base_cost(ad)}|{title}"
+    return {f"t|{ad.get('district')}|{base_cost(ad)}|{title}",
+            f"p|{ad.get('district')}|{ad.get('rooms')}|{round(ad.get('area') or 0)}|{base_cost(ad)}"}
 
 
 def base_cost(ad: dict) -> int | None:
@@ -490,6 +493,17 @@ def full_reject(ad: dict, cfg: dict, today: date) -> str | None:
         return "budget-total"
     if s.get("require_czynsz_known") and ad.get("czynsz") is None:
         return "czynsz-unknown"
+    cond = ad.get("condition") or ""
+    if cond.startswith("⚠️"):
+        return "needs-renovation"
+    min_year = s.get("min_build_year") or 0
+    if min_year:
+        by = ad.get("build_year")
+        if by and by < min_year:
+            return "old-building"
+        good = cond.startswith("Новостройка") or cond == "Высокий стандарт"
+        if not by and s.get("require_good_standard", True) and not good:
+            return "year-unknown"
     mode = s.get("pets", "allowed_or_unknown")
     if mode == "allowed" and ad.get("pets") not in ("yes", "maybe"):
         return "pets"
@@ -947,18 +961,24 @@ def main():
     if full and complete:
         state["market"] = compute_market(listing)
     passed = scan(cfg, state, listing, now, today)
-    seen_keys = {dedup_key(a) for a in list(state["ads"].values()) + list(state["pending"].values())}
+    seen_keys = set().union(*(dedup_keys(a) for a in list(state["ads"].values()) + list(state["pending"].values())))
     unique = []
     for ad in passed:
-        if dedup_key(ad) in seen_keys:  # то же объявление, выложенное повторно под другим id
+        if dedup_keys(ad) & seen_keys:  # та же квартира уже была в ленте — не повторяем
             state["rejected"][ad["id"]] = ["duplicate", now.isoformat()]
             log(f"  ≈ {ad['id']} дубликат: {ad['title'][:60]}")
             continue
-        seen_keys.add(dedup_key(ad))
+        seen_keys |= dedup_keys(ad)
         ad["queued_at"] = now.isoformat()
         state["pending"][ad["id"]] = ad
         unique.append(ad)
     passed = unique
+    for ad_id, ad in list(state["pending"].items()):
+        reason = full_reject(ad, cfg, today)
+        if reason:
+            state["rejected"][ad_id] = [reason, now.isoformat()]
+            del state["pending"][ad_id]
+            log(f"  − из очереди {ad_id} {reason}: {ad.get('title', '')[:50]}")
 
     if args.dry_run:
         log(f"DRY RUN: подходит {len(passed)} объявлений, первые {cfg['run']['max_posts_per_run']}:")
